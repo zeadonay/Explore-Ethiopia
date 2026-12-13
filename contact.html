@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan Your Trip | Explore Ethiopia</title>
+</head>
+<body>
+
+<header>
+<p><a href="index.html"><strong>Explore Ethiopia</strong></a></p>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="addis-ababa.html">Addis Ababa</a></li>
+<li><a href="lalibela.html">Lalibela</a></li>
+<li><a href="simien-mountains.html">Simien Mountains</a></li>
+<li><a href="axum.html">Axum</a></li>
+<li><a href="gondar.html">Gondar</a></li>
+<li><a href="harar.html">Harar</a></li>
+<li><a href="danakil-depression.html">Danakil Depression</a></li>
+<li><a href="omo-valley.html">Omo Valley</a></li>
+<li><a href="media.html">Media</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+<li><a href="contact.html">Plan Your Trip</a></li>
+</ul>
+</nav>
+<hr>
+</header>
+
+<main>
+<p><a href="index.html">← Home</a></p>
+<h1>Plan Your Trip</h1>
+<p>Tell us what you have in mind and we will suggest a route. Fields marked * are required.</p>
+
+<p><label for="plan-progress">Your planning progress: you have explored the guide and are about to send a request.</label><br>
+<progress id="plan-progress" value="2" max="3">2 of 3 steps</progress></p>
+
+<form id="trip-form" action="thanks.html" method="get">
+<fieldset>
+<legend>About you</legend>
+<p><label for="name">Full name *</label><br>
+<input type="text" id="name" name="name" placeholder="e.g. Abebe Kebede" required autocomplete="name"></p>
+<p><label for="email">Email *</label><br>
+<input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email"></p>
+<p><label for="phone">Phone (optional)</label><br>
+<input type="tel" id="phone" name="phone" placeholder="+251 91 123 4567" autocomplete="tel"></p>
+<p><label for="country">Country of residence</label><br>
+<input type="text" id="country" name="country" placeholder="e.g. Kenya" autocomplete="country-name"></p>
+</fieldset>
+
+<fieldset>
+<legend>Your trip</legend>
+<p><label for="destination">Main destination *</label><br>
+<select id="destination" name="destination" required>
+<option value="" disabled selected>Choose a destination</option>
+<option>Addis Ababa</option>
+<option>Lalibela</option>
+<option>Simien Mountains</option>
+<option>Axum</option>
+<option>Gondar</option>
+<option>Harar</option>
+<option>Danakil Depression</option>
+<option>Omo Valley</option>
+<option>Not sure yet</option>
+</select></p>
+<p><label for="date">Preferred start date</label><br>
+<input type="date" id="date" name="date"></p>
+<p><label for="days">Number of days</label><br>
+<input type="number" id="days" name="days" min="1" max="60" placeholder="e.g. 10"></p>
+<p><label for="travelers">Number of travelers</label><br>
+<input type="number" id="travelers" name="travelers" min="1" max="20" placeholder="e.g. 2"></p>
+<p><label for="budget">Budget per person (USD)</label><br>
+<select id="budget" name="budget">
+<option value="" disabled selected>Choose a range</option>
+<option value="under-1000">Under $1,000</option>
+<option value="1000-2000">$1,000 to $2,000</option>
+<option value="2000-3500">$2,000 to $3,500</option>
+<option value="3500-plus">Over $3,500</option>
+</select></p>
+</fieldset>
+
+<fieldset>
+<legend>Interests</legend>
+<label><input type="checkbox" name="interests" value="history"> History and heritage</label><br>
+<label><input type="checkbox" name="interests" value="hiking"> Hiking and wildlife</label><br>
+<label><input type="checkbox" name="interests" value="culture"> Cultural festivals</label><br>
+<label><input type="checkbox" name="interests" value="food"> Food and coffee</label><br>
+<label><input type="checkbox" name="interests" value="adventure"> Volcanoes and desert adventure</label>
+</fieldset>
+
+<fieldset>
+<legend>Travel style</legend>
+<label><input type="radio" name="style" value="budget"> Budget</label><br>
+<label><input type="radio" name="style" value="comfort" checked> Comfort</label><br>
+<label><input type="radio" name="style" value="luxury"> Luxury</label>
+</fieldset>
+
+<fieldset>
+<legend>A few extras</legend>
+<p><label for="website">Your website (optional)</label><br>
+<input type="url" id="website" name="website" placeholder="https://example.com"></p>
+<p><label for="contact-time">Best time for us to contact you</label><br>
+<input type="time" id="contact-time" name="contact-time"></p>
+<p><label for="colour">Pick a colour for your itinerary</label><br>
+<input type="color" id="colour" name="colour" value="#078930"></p>
+<p><label for="adventure">How adventurous are you? (1 = relaxed, 10 = extreme)</label><br>
+<input type="range" id="adventure" name="adventure" min="1" max="10" value="5"></p>
+</fieldset>
+
+<p><label for="message">Anything else we should know?</label><br>
+<textarea id="message" name="message" rows="5" cols="50" maxlength="1000" placeholder="Dietary needs, mobility, festivals you want to catch, questions…"></textarea></p>
+
+<p><label><input type="checkbox" name="agree" required> I agree to be contacted about this request *</label></p>
+<p><button type="submit">Send request</button> <button type="reset">Clear form</button></p>
+</form>
+
+<h2>Share your feedback</h2>
+<form id="feedback-form" action="thanks.html" method="get">
+<p><label for="fb-name">Name</label><br>
+<input type="text" id="fb-name" name="name" placeholder="Your name"></p>
+<p><label for="fb-rating">How helpful was this guide?</label><br>
+<select id="fb-rating" name="rating">
+<option value="5">5 – Very helpful</option>
+<option value="4">4 – Helpful</option>
+<option value="3">3 – Okay</option>
+<option value="2">2 – Needs work</option>
+<option value="1">1 – Not helpful</option>
+</select></p>
+<p><label for="fb-comment">Comments</label><br>
+<textarea id="fb-comment" name="comment" rows="4" cols="50" placeholder="What should we add or fix?" required></textarea></p>
+<p><button type="submit">Submit feedback</button></p>
+</form>
+</main>
+
+<footer>
+<hr>
+<section>
+<h2>Get travel tips by email</h2>
+<form id="newsletter-form" action="thanks.html" method="get">
+<p><label for="nl-email">Email address</label><br>
+<input type="email" id="nl-email" name="email" placeholder="you@example.com" required autocomplete="email">
+<button type="submit">Subscribe</button></p>
+</form>
+</section>
+
+<p>Explore Ethiopia. A simple starter guide, not official travel advice.</p>
+</footer>
+</body>
+</html>
