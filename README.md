@@ -1,2 +1,2 @@
-# Waste-Tracker
-A system designed to improve waste collection efficiency by allowing residents to submit waste collection requests, administrators to schedule pickups and assign workers, and residents to track the status of their requests. The system also provides notifications and reports to help monitor collection activities and ensure timely service delivery.
+# EXPLORE-ETHIOPIA 
+A friendly educational website where people can learn about Ethiopia’s history, culture, traditions, and landmarks through short articles, photos, fun facts, and interactive quizzes. From the rock-hewn churches of Lalibela to the origin of coffee, visitors and locals can discover what makes Ethiopia special and gain a deeper appreciation for the country.
